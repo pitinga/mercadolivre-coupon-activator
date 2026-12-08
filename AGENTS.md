@@ -1,0 +1,9 @@
+# AGENTS.md
+
+Leia [README.md](README.md), [CHANGELOG.md](CHANGELOG.md) e os testes antes de alterar a automação JavaScript executada no navegador. Preserve as versões históricas, comportamento de retomada, limites e interrupção por recusas HTTP; não execute automação autenticada real sem autorização. Para JavaScript no navegador, use recursos ECMAScript estáveis suportados pelos navegadores-alvo; quando Node.js for utilizado em desenvolvimento/testes, siga a política LTS.
+
+## Política obrigatória de versões de linguagens e runtimes
+
+- Usar sempre a linha LTS (Long-Term Support) mais recente, em disponibilidade geral, e seu último patch estável suportado para cada linguagem, runtime, compilador e SDK pertinente ao desenvolvimento ativo, build e CI. Quando não existir LTS formal, usar a versão estável mais recente recomendada e com suporte ativo dos mantenedores oficiais. Não adotar versões preview, beta, RC, nightly ou sem suporte como padrão.
+- Antes de cada ciclo de desenvolvimento, verificar versões e ciclos de suporte nas fontes oficiais e comparar com as versões fixadas no repositório, CI e manifestos. Manter versões explícitas e builds reproduzíveis; não usar `latest` flutuante em substituição à versão verificada. Registrar divergências e migrar pelo fluxo aprovado, com testes de compatibilidade e regressão.
+- Distinguir a toolchain de desenvolvimento/build da compatibilidade mínima de consumidores, plataformas, bytecode/APIs, upstream ou fixtures de benchmark. Preservar esses contratos; quando a última LTS não for viável, documentar a restrição exata, evidência oficial, exceção temporária aprovada e plano de migração. Versões fixadas existentes descrevem o estado atual, não uma exceção permanente. Não rebaixar silenciosamente, alterar contratos públicos ou contornar revisão, CI e gates de release.
